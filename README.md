@@ -1,193 +1,100 @@
-\<!-- ================= PROFILE HEADER ================= -->
+# Rahul
 
-\<div align="center">
+### RTL Design Engineer | FPGA | RISC-V | SoC Architecture
 
-# RAHUL
+**Designing digital hardware. Building systems. Exploring computer architecture.**
 
-### RTL DESIGN ENGINEER · FPGA · RISC-V · SoC ARCHITECTURE
-
-**Building reliable digital hardware through architecture, RTL design and FPGA prototyping.**
-
-\<br/>
-
-\<a href="[https://github.com/R4hul2002](https://github.com/R4hul2002)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-R4hul2002-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-R4hul2002-161B22?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<img src="[https://img.shields.io/badge/Location-Chennai%2C%20India-161B22?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Location-Chennai%2C%20India-161B22?style=for-the-badge\&logo=googlemaps\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Focus-Digital%20Design-161B22?style=for-the-badge](https://img.shields.io/badge/Focus-Digital%20Design-161B22?style=for-the-badge)"/>
-
-\<br/>\<br/>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-R4hul2002-161B22?style=for-the-badge&logo=github)](https://github.com/R4hul2002)
+![RTL Design](https://img.shields.io/badge/RTL-Design-2563EB?style=for-the-badge)
+![FPGA](https://img.shields.io/badge/FPGA-Engineering-7C3AED?style=for-the-badge)
 
 ---
 
-\<!-- ================= ABOUT ================= -->
+## About Me
 
-## `01` / ABOUT ME
+I'm an RTL Design Engineer with **2.5+ years of experience** in digital hardware design, memory subsystems and FPGA prototyping.
 
-I'm an **RTL Design Engineer** with 2.5+ years of experience in digital hardware design and FPGA prototyping.
+My interests span digital architecture, processor design, memory systems and hardware-software integration.
 
-My engineering interests lie at the intersection of digital architecture, memory subsystems, processor design and hardware-software integration.
-
-I enjoy taking hardware concepts from architecture to synthesizable RTL, simulation and FPGA implementation.
-
-- Designing scalable digital hardware architectures.
-- Developing memory subsystems and bus interfaces.
-- Exploring RISC-V processor architectures.
-- Building FPGA-based networking systems.
-- Continuously learning advanced SoC design methodologies.
+- Digital RTL design using Verilog and SystemVerilog.
+- Multi-bank SRAM and memory subsystem architecture.
+- AXI and APB interface integration.
+- FPGA prototyping and hardware debugging.
+- RISC-V architecture and SoC development.
 
 ---
 
-\<!-- ================= TECH STACK ================= -->
+## Technical Expertise
 
-## `02` / TECHNICAL ARSENAL
-
-\<div align="center">
-
-### Hardware Description & Design
-
-\<img src="[https://skillicons.dev/icons?i=c,python,rust&theme=dark](https://skillicons.dev/icons?i=c,python,rust\&theme=dark)"/>
-
-\<br/>
-
-\<img src="[https://img.shields.io/badge/SystemVerilog-RTL%20Design-3178C6?style=flat-square](https://img.shields.io/badge/SystemVerilog-RTL%20Design-3178C6?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Verilog-HDL-3178C6?style=flat-square](https://img.shields.io/badge/Verilog-HDL-3178C6?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/FSM-Digital%20Design-3178C6?style=flat-square](https://img.shields.io/badge/FSM-Digital%20Design-3178C6?style=flat-square)"/>
-
-### Architecture & Protocols
-
-\<img src="[https://img.shields.io/badge/AXI-Protocol-6C5CE7?style=for-the-badge](https://img.shields.io/badge/AXI-Protocol-6C5CE7?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/APB-Protocol-6C5CE7?style=for-the-badge](https://img.shields.io/badge/APB-Protocol-6C5CE7?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/RISC--V-Architecture-6C5CE7?style=for-the-badge](https://img.shields.io/badge/RISC--V-Architecture-6C5CE7?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/SRAM-Memory%20Architecture-6C5CE7?style=for-the-badge](https://img.shields.io/badge/SRAM-Memory%20Architecture-6C5CE7?style=for-the-badge)"/>
-
-### EDA & Development Tools
-
-\<img src="[https://img.shields.io/badge/Synopsys-Design%20Compiler-FF6B35?style=flat-square](https://img.shields.io/badge/Synopsys-Design%20Compiler-FF6B35?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Synopsys-VCS-FF6B35?style=flat-square](https://img.shields.io/badge/Synopsys-VCS-FF6B35?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/AMD-Xilinx%20Vivado-EA4335?style=flat-square](https://img.shields.io/badge/AMD-Xilinx%20Vivado-EA4335?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square](https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square)"/>
-
-\</div>
+| Category | Technologies |
+|:---|:---|
+| HDL | SystemVerilog, Verilog |
+| Digital Design | RTL, FSM, Pipelining |
+| Protocols | AXI, APB, Ethernet |
+| Memory | SRAM, Multi-bank Architecture |
+| FPGA | AMD/Xilinx Vivado |
+| EDA | Synopsys Design Compiler, VCS |
+| Programming | C, Python, Rust |
+| Architecture | RISC-V, SoC Design |
 
 ---
 
-\<!-- ================= PROJECTS ================= -->
+## Engineering Projects
 
-## `03` / ENGINEERING PROJECTS
-
-\<table width="100%">
-\<tr>
-\<td width="50%" valign="top">
-
-### Memory Subsystem Design
+### 01. Memory Subsystem Design
 
 Multi-bank SRAM architecture and memory subsystem development.
 
-- AXI / APB interfaces
-- Memory organization
-- Multi-bank architecture
-- RTL implementation
+`SystemVerilog` `AXI` `APB` `SRAM`
 
-\</td>
-\<td width="50%" valign="top">
+### 02. RISC-V Development
 
-### RISC-V Development
+Processor architecture exploration, toolchain development and hardware/software integration.
 
-Exploring processor architecture and hardware/software integration.
+`RISC-V` `C` `Rust` `FPGA`
 
-- RISC-V ecosystem
-- Toolchain development
-- FPGA prototyping
-- System-level experimentation
+### 03. FPGA Networking
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+Bidirectional 1 Gbps FPGA networking bridge development.
 
-### FPGA Networking
+`FPGA` `Ethernet` `RTL` `Networking`
 
-Development of a bidirectional 1 Gbps FPGA networking bridge.
+### 04. Ethernet MAC
 
-- Ethernet networking
-- FPGA implementation
-- Hardware integration
-- Debugging and validation
+Ethernet MAC architecture, digital communication and hardware validation.
 
-\</td>
-\<td width="50%" valign="top">
-
-### Ethernet MAC
-
-Digital communication and Ethernet MAC development.
-
-- MAC architecture
-- Digital interfaces
-- Hardware validation
-- FPGA experimentation
-
-\</td>
-\</tr>
-\</table>
+`SystemVerilog` `Ethernet` `Vivado`
 
 ---
 
-\<!-- ================= CURRENT FOCUS ================= -->
+## Currently Exploring
 
-## `04` / CURRENTLY EXPLORING
-
-```text
-01  Advanced RTL Microarchitecture
-02  RISC-V SoC Development
-03  FPGA-Based Networking Systems
-04  Memory Subsystem Architecture
-05  Hardware Verification & Validation
-06  Embedded Linux & Hardware Integration
-```
+- Advanced RTL Microarchitecture
+- RISC-V SoC Development
+- FPGA-Based Networking Systems
+- High-Performance Memory Subsystems
+- Hardware Verification and Validation
+- Embedded Linux and Hardware Integration
 
 ---
 
-\<!-- ================= GITHUB ACTIVITY ================= -->
+## GitHub Analytics
 
-## `05` / GITHUB ACTIVITY
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=R4hul2002&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9)
 
-\<div align="center">
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=R4hul2002&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=R4hul2002&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=R4hul2002\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&icon_color=58A6FF\&text_color=C9D1D9)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=R4hul2002&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=R4hul2002\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&text_color=C9D1D9)"/>
-
-\<br/>\<br/>
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=R4hul2002&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=R4hul2002\&bg_color=0D1117\&color=58A6FF\&line=1F6FEB\&point=FFFFFF\&area=true\&hide_border=true)"/>
-
-\</div>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=R4hul2002&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true)
 
 ---
 
-\<!-- ================= CONNECT ================= -->
+## Connect With Me
 
-## `06` / LET'S CONNECT
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/R4hul2002)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
 
-\<div align="center">
-
-Interested in digital design, FPGA engineering, RISC-V and computer architecture.
-
-\<br/>\<br/>
-
-\<a href="[https://github.com/R4hul2002](https://github.com/R4hul2002)">
-\<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-
-\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a>
-
-\<br/>\<br/>
+---
 
 **DESIGN · IMPLEMENT · VERIFY · REPEAT**
 
-\<sub>Building reliable digital systems, one block at a time.\</sub>
-
-\</div>
+*Building reliable digital systems, one block at a time.*
