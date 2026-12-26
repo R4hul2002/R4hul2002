@@ -148,10 +148,10 @@ Ethernet MAC architecture, FPGA implementation and validation.
 
 ## Engineering Analytics
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=R4hul2002&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=00D9FF&text_color=E6EDF3" alt="GitHub stats" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=R4hul2002&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=E6EDF3" alt="Top languages" height="170" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/R4hul2002/R4hul2002/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
