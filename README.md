@@ -83,9 +83,7 @@ RTL Design Engineer with 2.5+ years of experience in digital design, verificatio
 
 ---
 
-## Selected Projects
-
-> Replace each `REPO-NAME` with the real repository name and each diagram path with a rendered architecture thumbnail. Remove any row you cannot back with a repository.
+<!-- ## Selected Projects
 
 <table>
   <tr>
@@ -146,7 +144,7 @@ Ethernet MAC architecture, FPGA implementation and validation.
   </tr>
 </table>
 
----
+--- -->
 
 ## Engineering Analytics
 
