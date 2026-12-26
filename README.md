@@ -9,8 +9,8 @@
 <p align="center"><em>Designing digital hardware. Building systems. Exploring computer architecture.</em></p>
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-58A6FF?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-58A6FF?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
+  <a href="mailto:rahulnatrajan20@gmail.com"><img src="https://img.shields.io/badge/Email-58A6FF?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/rahul-muthukumar"><img src="https://img.shields.io/badge/LinkedIn-58A6FF?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
   <a href="https://github.com/R4hul2002"><img src="https://img.shields.io/badge/GitHub-R4hul2002-58A6FF?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
 </p>
 
